@@ -2,7 +2,7 @@
 This is a project about solving the [Dining Philosophers](https://en.wikipedia.org/wiki/Dining_philosophers_problem) problem in C.
 
 ## Tester
-[![eval](https://img.shields.io/badge/github-eval-blue?logo=github&logoColor=%2324A1C1&labelColor=black)](https://github.com/Heixier/eval#philosophers)
+[![eval](https://img.shields.io/badge/github-eval-blue?logo=github&logoColor=%2324A1C1&labelColor=black)](https://github.com/Heixier/eval#philosophers)  
 I have written a Bash [tester](https://raw.githubusercontent.com/Heixier/eval/refs/heads/main/projects/philo/philo_test.sh) for this project. This tester allows you to run through all the cases required for the evaluation with minimal performance overhead.
 
 ## Hardware
