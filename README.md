@@ -4,7 +4,6 @@ This is a project about solving the [Dining Philosophers](https://en.wikipedia.o
 ## Tester
 [![eval](https://img.shields.io/badge/github-eval-blue?logo=github&logoColor=%2324A1C1&labelColor=black)](https://github.com/Heixier/eval#philosophers)  
 I have written a Bash [tester](https://raw.githubusercontent.com/Heixier/eval/refs/heads/main/projects/philo/philo_test.sh) for this project. This tester allows you to run through all the cases required for the evaluation with minimal performance overhead.
-
 ## Hardware
 Keep in mind that this project is highly dependent on the physical hardware topology of your actual system. You can use `lscpu | awk '/^CPU\(s\):/ { print $2 }'` to quickly check how many threads you have.  
 Personally, I recommend getting the model name directly with `lscpu | grep "Model name"` and reading [the documentation](https://www.intel.com/content/www/us/en/products/sku/134591/intel-core-i712700-processor-25m-cache-up-to-4-90-ghz/specifications.html) yourself.  
